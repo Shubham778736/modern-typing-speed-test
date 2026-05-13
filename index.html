@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Typing Speed Test</title>
+
+  <link rel="stylesheet" href="style.css"/>
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+</head>
+<body>
+
+  <div class="container">
+
+    <div class="top-bar">
+      <h1>Typing Speed Test</h1>
+
+      <button id="themeBtn">🌙</button>
+    </div>
+
+    <div class="difficulty-box">
+      <label>Difficulty:</label>
+
+      <select id="difficulty">
+        <option value="easy">Easy</option>
+        <option value="medium" selected>Medium</option>
+        <option value="hard">Hard</option>
+      </select>
+    </div>
+
+    <div class="quote-box" id="quote"></div>
+
+    <textarea
+      id="input"
+      placeholder="Start typing here..."
+      spellcheck="false"
+    ></textarea>
+
+    <div class="stats">
+
+      <div class="card">
+        <h2 id="wpm">0</h2>
+        <p>WPM</p>
+      </div>
+
+      <div class="card">
+        <h2 id="accuracy">100%</h2>
+        <p>Accuracy</p>
+      </div>
+
+      <div class="card">
+        <h2 id="mistakes">0</h2>
+        <p>Mistakes</p>
+      </div>
+
+      <div class="card">
+        <h2 id="timer">60</h2>
+        <p>Seconds</p>
+      </div>
+
+    </div>
+
+    <button class="restart-btn" id="restartBtn">
+      Restart Test
+    </button>
+
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
